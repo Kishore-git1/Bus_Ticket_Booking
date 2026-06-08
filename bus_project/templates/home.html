@@ -1,0 +1,402 @@
+<html>
+    <head>
+        <title>BUS TICKET RESERVATION FORM</title>    
+    </head>
+    <body>
+
+        {% load static %}
+        <link rel="stylesheet" type="text/css" href="{% static '/css/style.css' %}">
+
+
+        <style>
+            *{
+                margin: 0px;
+            }
+            #div1{
+                height: 100vh;
+                background-image: url("https://wallpapercave.com/wp/wp9185615.jpg");
+                background-size: cover;
+            }
+
+            #div2{
+                height: 650px;
+                width: 500px;
+                background-color: white;
+                border-radius: 30px;
+                padding-left: 100px;
+                position: absolute;
+                top: 10px;
+                right: 60px;
+            }
+            #h1{
+                position: absolute;
+                top: 30px;
+                font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+            }
+            #f_name{
+                position: absolute;
+                top: 110px;
+                right: 100px;
+                padding: 10px;
+                width: 19vw;
+                padding-left: 9px;
+                padding-right: 10px;
+                border-top: none;
+                border-left: none;
+                border-right: none;
+                padding-left: 10px;
+             
+                font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+            }
+   
+            #f_name1{
+                position: absolute;
+                top: 123px;
+                left: 119px;
+                font-size: 20px;
+                font-size: 16px;
+
+                font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            }
+
+            #l_name{
+                position: absolute;
+                top: 165px;
+                right: 100px;
+                padding: 9px;
+                width: 19vw;
+                border-top: none;
+                border-left: none;
+                border-right: none;
+                padding-left: 10px;
+    
+                font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+            }
+   
+            #l_name1{
+                position: absolute;
+                top: 171px;
+                left: 119px;
+                font-size: 20px;
+                font-size: 16px;
+
+                font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            }
+
+            #num{
+                position: absolute;
+                top: 215px;
+                right: 100px;
+                padding: 9px;
+                width: 19vw;
+                border-top: none;
+                border-left: none;
+                border-right: none;
+                padding-left: 10px;
+    
+                font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+            }
+   
+            #num1{
+                position: absolute;
+                top: 218px;
+                left: 0px;
+                left: 115px;
+
+                font-size: 20px;
+                font-size: 16px;
+
+                font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            }
+            #mail{
+                position: absolute;
+                top: 265px;
+                right: 100px;
+                padding: 9px;
+                width: 19vw;
+                border-top: none;
+                border-left: none;
+                border-right: none;
+                padding-left: 10px;
+    
+                font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+            }
+   
+            #mail1{
+                position: absolute;
+                top: 268px;
+                left: 159px;
+                font-size: 20px;
+                font-size: 16px;
+
+                font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            }
+            
+            #gende{
+                position: absolute;
+                top: 317px;
+                right: 100px;
+                padding: 9px;
+                width: 19vw;
+                border-top: none;
+                border-left: none;
+                border-right: none;
+                padding-left: 10px;
+
+                
+                font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+            }
+   
+            #gende1{
+                position: absolute;
+                top: 320px;
+                left: 145px;
+          
+                font-size: 16px;
+
+                font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            }
+
+            #tick{
+                position: absolute;
+                top: 380px;
+                right: 100px;
+                padding: 9px;
+                width: 19vw;
+                border-top: none;
+                border-left: none;
+                border-right: none;
+                padding-left: 10px;
+    
+                font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+            }
+   
+            #tick1{
+                position: absolute;
+                top: 373px;
+                left: 55px;
+                text-indent: 21px;
+                font-size: 16px;
+                font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            }
+
+            #dis{
+                position: absolute;
+                top: 440px;
+                right: 100px;
+                padding: 9px;
+                width: 19vw;
+                border-top: none;
+                border-left: none;
+                border-right: none;
+                padding-left: 10px;
+    
+                font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+            }
+   
+            #dis1{
+                position: absolute;
+                top: 429px;
+                left: 30px;
+                text-indent: 29px;
+                font-size: 16px;
+                font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            }
+
+            #cit{
+                position: absolute;
+                top: 492px;
+                right: 100px;
+                padding: 9px;
+                width: 19vw;
+                border-top: none;
+                border-left: none;
+                border-right: none;
+                padding-left: 10px;
+    
+                font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+            }
+   
+            #cit1{
+                position: absolute;
+                top: 499px;
+                left: 159px;
+                text-indent: 21px;
+                font-size: 16px;
+                font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            }
+
+            #reg1{
+                padding: 15px;
+                padding-left: 20px;
+                padding-right: 20px;
+                border-radius: 5px;
+                background-color:skyblue;
+                position: absolute;
+                top: 550px;
+                left: 250px;
+            }
+
+
+            body{
+                background-color:lightyellow;
+
+
+            }
+
+
+                #div3{
+                    height: 100vh;
+
+                }
+
+            h1{
+            padding-top: 20px;
+            padding-bottom: 20px;
+            }
+
+            table,thead,th,tbody,td,tr{
+                    border: 1px solid black;
+                    padding-top: 10px;
+                    padding: 2px;
+                    padding-left: 15px;
+                    padding-right: 15px;
+                    text-indent: 10px;
+                    /* position: absolute; */
+                    /* top: 100px; */
+                    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+                }
+
+           #update{
+            padding-top: 8px;
+            padding-bottom: 8px;
+            background-color:skyblue;
+            color:white ;
+            cursor: pointer;
+           }
+
+           #delete{
+            padding-top: 8px;
+            padding-bottom: 8px;
+            background-color:rgb(212, 27, 14);
+            color:white ;
+            cursor: pointer;
+           }
+        </style>
+
+        <div id="div1">
+            <div id="div2">
+                <center>
+                    <h1 id="h1">Bus Ticket Reservation Form</h1>
+
+                </center>
+                
+                <form action="read" method="post">
+                    {% csrf_token %}
+    
+                    <label for="f_name" id="f_name1">First name:</label>
+                    <input type="text" name="first" id="f_name" placeholder="enter your first name" required>
+                    <br><br>
+                     
+                    
+                    <label for="l_name" id="l_name1">Last name:</label>
+                    <input type="text" name="last" id="l_name" placeholder="enter your last name" required>
+                    <br><br>
+            
+                     <label for="numb" id="num1">Contact no:</label>
+                    <input type="text" name="number" id="num" placeholder="enter your number" required>
+                    <br><br>
+    
+                    
+                   <label for="mail" id="mail1">Email:</label>
+                    <input type="text" name="email" id="mail" placeholder="enter your email" required>
+                    <br><br>
+    
+                    
+                    <label for="gende" id="gende1">Gender:</label required>
+                    <input type="text" name="gender" id="gende" placeholder="enter Male (or) Female">
+                    <br><br>
+    
+                    
+                     <label for="tick" id="tick1">What type of <br> ticket do you need?:</label  required>
+                    <input type="text" name="ticket" id="tick" placeholder="ex: monthly pass or yearly pass">
+                    <br><br>
+    
+                    
+                    <label for="dis" id="dis1">What type of <br> discount do you need ?:</label  required>
+                <input type="text" name="discount" id="dis" placeholder="ex: student or disability">
+                    <br><br>
+    
+                    <label for="cit" id="cit1">city:</label  required>
+                    <input type="text" name="city" id="cit" placeholder="enter your city">
+                    <br><br>
+    
+                    <input id="reg1" type="submit" value="Register"> 
+                </form>
+            </div>
+
+        </div>
+
+
+        {% if datas %}
+        <div id="div3">
+            <div>
+                
+            </div>
+
+           
+            <center>
+                <h1 >View Booking</h1>
+            </center>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Sno</th>
+                        <th>First name</th>
+                        <th>Last name</th>
+                        <th>Contact no</th>
+                        <th>Email</th>
+                        <th>Gender</th>
+                        <th>What type of ticket <br>do you need </th>
+                        <th>What type of discount <br>do you need ?</th>
+                        <th>City</th>
+                        <th>Update the pass</th>
+                        <th>Delete the pass</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for data in datas %}
+                    <tr>
+                        <td>{{forloop.counter}}</td>
+                        <td>{{data.First}}</td>
+                        <td>{{data.Last}}</td>
+                        <td>{{data.Number}}</td>
+                        <td>{{data.Email}}</td>
+                        <td>{{data.Gender}}</td>
+                        <td>{{data.Ticket}}</td>
+                        <td>{{data.Discount}}</td>
+                        <td>{{data.City}}</td>
+                        <td><a href="/update/{{data.id}}" ><button id="update">Update</button></a></td>
+                        <td><a href="/delete/{{data.id}}"><button id="delete">Delete</button></a></td>
+                    </tr>
+                   
+                  {% endfor %}
+                  
+                </tbody>
+            </table>
+    
+        </div>
+        {% endif %}
+       </body>
+    
+</html>
